@@ -2,7 +2,7 @@
 
 ![Devien George](https://capsule-render.vercel.app/api?type=rect&color=0c0a09&height=170&section=header&text=Devien%20George&fontSize=48&fontColor=fafaf9&fontAlignY=42&desc=Full-Stack%20Software%20Engineer&descAlignY=68&descSize=18&descColor=d97706)
 
-**Devien George** is a full-stack software engineer based in Cairo, Egypt, with 4+ years building production web platforms in React, Node.js, TypeScript, and PHP/Laravel — from multi-tenant SaaS to luxury travel booking. Computer Science graduate of Helwan University (2026).
+**Devien George** is a full-stack software engineer based in Cairo, Egypt, with 4+ years building production web platforms in React, Node.js, TypeScript, and PHP/Laravel — from multi-tenant SaaS to luxury travel booking. Computer Science graduate of Capital University (formerly Helwan University, 2026).
 
 Cairo, Egypt · [deviengeorge.me](https://deviengeorge.me)
 
@@ -58,6 +58,7 @@ Client repos are private — full case studies (architecture, challenges, impact
 |---|---|
 | [**sshm**](https://github.com/deviengeorge/sshm) | Bitwarden-powered SSH manager — interactive selection, tunnel presets, multi-hop ([case study](https://deviengeorge.me/projects/sshm)) |
 | [**taswib**](https://github.com/deviengeorge/taswib) | Windows tray app that fixes text typed in the wrong keyboard layout (Arabic ⇄ English), with auto-update ([case study](https://deviengeorge.me/projects/taswib)) |
+| [**padnum**](https://github.com/deviengeorge/padnum) | Turns a laptop touchpad into a numpad with volume and brightness sliders. Hold Caps Lock, tap, release. Linux (Hyprland, X11, GNOME) |
 | [**dotfiles**](https://github.com/deviengeorge/dotfiles) | Arch Linux + Hyprland + Noctalia Shell config, managed with GNU Stow |
 
 <br>
