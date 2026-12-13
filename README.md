@@ -59,6 +59,7 @@ Client repos are private — full case studies (architecture, challenges, impact
 | [**sshm**](https://github.com/deviengeorge/sshm) | Bitwarden-powered SSH manager — interactive selection, tunnel presets, multi-hop ([case study](https://deviengeorge.me/projects/sshm)) |
 | [**taswib**](https://github.com/deviengeorge/taswib) | Windows tray app that fixes text typed in the wrong keyboard layout (Arabic ⇄ English), with auto-update ([case study](https://deviengeorge.me/projects/taswib)) |
 | [**padnum**](https://github.com/deviengeorge/padnum) | Turns a laptop touchpad into a numpad with volume and brightness sliders. Hold Caps Lock, tap, release. Linux (Hyprland, X11, GNOME) |
+| [**wallpick**](https://github.com/deviengeorge/wallpick) | Full screen wallpaper carousel for Linux: scroll, search, light/dark tabs ([case study](https://deviengeorge.me/projects/wallpick)) |
 | [**dotfiles**](https://github.com/deviengeorge/dotfiles) | Arch Linux + Hyprland + Noctalia Shell config, managed with GNU Stow |
 
 <br>
